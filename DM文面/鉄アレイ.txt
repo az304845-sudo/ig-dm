@@ -6,4 +6,4 @@
 【画像のAI：地面の場面】
 Ground level close-up: the same 10 kg dumbbell lies half-embedded in light-gray granite paving stones, with a ring of radial cracks around it. NO crater, NO explosion, NO fire, NO smoke. Low camera angle, daylight.
 
-コツ：計算した答え（ひびが入るだけ）に合わせて、画像のAIに「爆発させない」とはっきり書くと、大げさな画になりません。
+計算ではひびが入るだけなので、画像のAIには「爆発させない」とはっきり書くと、大げさな画になりません。

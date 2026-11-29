@@ -6,4 +6,4 @@ First-person view on the snowy summit rim of Mount Fuji, early morning. From my 
 【動画のAI（Kling）：動かす】
 Slow steady push-in along the polished steel slide toward the sea of clouds, clouds drifting slowly. Photoreal documentary footage, natural light, no people, no text.
 
-コツ：先に最初のコマを画像で作り、それを動画のAIで動かすと見た目がそろいます。
+先に最初のコマを画像で作って、それを動画のAIで動かすと、見た目がそろいます。
