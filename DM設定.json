@@ -81,15 +81,6 @@
   "file": "DM文面/光.txt"
  },
  {
-  "key": "k29n",
-  "keywords": [
-   "客船",
-   "きゃくせん"
-  ],
-  "file": "DM文面/客船.txt",
-  "shortcode": "DgJzdTMtSmm"
- },
- {
   "key": "r16",
   "keywords": [
    "海",
@@ -250,5 +241,15 @@
   ],
   "file": "DM文面/ローマ.txt",
   "shortcode": "DgWCUb2vtyj"
+ },
+ {
+  "key": "k29v2",
+  "keywords": [
+   "船",
+   "ふね",
+   "フネ"
+  ],
+  "file": "DM文面/船.txt",
+  "shortcode": "DgZsqvQIAET"
  }
 ]
