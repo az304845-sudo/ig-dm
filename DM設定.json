@@ -117,7 +117,8 @@
    "風船",
    "ふうせん",
    "フウセン",
-   "風剣"
+   "風剣",
+   "風邪"
   ],
   "file": "DM文面/風船.txt",
   "shortcode": "DgNuUkMBxIY"
@@ -172,7 +173,8 @@
   "key": "k33v2d",
   "keywords": [
    "坂",
-   "さか"
+   "さか",
+   "板"
   ],
   "file": "DM文面/坂_v2.txt",
   "shortcode": "DgP1D-CSVCA"
