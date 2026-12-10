@@ -1,0 +1,4 @@
+鎖の網が玉を包む映像を、Claude に作らせるプロンプトの全文です。
+https://yuma-ai-works.pages.dev/s/r23.md
+
+プロンプトと、静止画を見て直させた言葉まで入っています。作業はパソコンです。Claude Code は有料、Blender は無料で使えます。
